@@ -1,7 +1,8 @@
 ---
-title: "JazzCash Withdrawal Charges: What to Expect"
-description: "How JazzCash withdrawal charges typically work for mobile gaming and wallet apps in Pakistan, and what to check before you confirm a withdrawal."
+title: "JazzCash Withdrawal Charges: There's No Fixed Rate, Here's Why"
+description: "JazzCash withdrawal charges change by amount, destination and verification tier, and the official schedule is reissued quarterly. Last checked 29 Nov 2026 — what to verify before you withdraw."
 publishDate: "2026-10-13"
+updatedDate: "2026-11-29"
 author: "PakRummyOfficial.com Editorial Team"
 category: "payments"
 image: "/images/blog-jazzcash-withdrawal-charges-hero.webp"
@@ -19,7 +20,7 @@ relatedLinks:
 
 ## Direct answer
 
-JazzCash withdrawal charges depend on the transaction amount, destination, and the receiving app's fee policy, and are not a single fixed rate. Confirm the exact charge on your withdrawal screen, and note that identity verification status can delay a withdrawal independently of any fee.
+There's no single JazzCash withdrawal charge. Mobilink Microfinance Bank's own Schedule of Charges sets the rate by transaction amount, destination, and your account's verification tier, and that schedule changes every quarter. The specific document this page used to link to covered January to March 2026 and has since expired. The only number worth trusting is the one shown on your own withdrawal confirmation screen at the time you transact.
 
 ## Why there's no single answer
 
@@ -54,11 +55,11 @@ See our [withdrawal guide](/withdrawal/) for what's currently been verified.
 
 ## Where to check JazzCash's own current rates
 
-JazzCash is operated by Mobilink Microfinance Bank, which publishes its own quarterly Schedule of Charges directly — that's the source we'd point you to over a third-party roundup, since those often disagree with each other and go stale within a quarter:
+JazzCash is operated by Mobilink Microfinance Bank, which publishes its own quarterly Schedule of Charges directly — that's the source we'd point you to over a third-party roundup, since those often disagree with each other and go stale within a quarter.
 
-- [Mobilink Microfinance Bank Schedule of Charges (branchless banking, current quarter)](https://mobilinkbank.com/assets/documents/SOC_Q1_2026.pdf)
+**A note on the link we used to publish here:** this page previously linked to Mobilink Microfinance Bank's Q1 2026 Schedule of Charges, covering January to March 2026. As of 29 November 2026, that document is three quarters out of date, and we could not confirm a stable, current replacement URL during this review. Go to [Mobilink Microfinance Bank's JazzCash digital banking page](https://mobilinkbank.com/digital-banking/jazz-cash) and look for the current Schedule of Charges from there. Check the effective dates printed on whatever document you open — a quarter-dated filename showing up first in a search isn't proof it's still current.
 
-That covers JazzCash's own general cash-out and transfer fees for the quarter shown — not a Pak Rummy–specific number, and these schedules are reissued every quarter, so check the date on the document against today's before relying on it.
+That document covers JazzCash's own general cash-out and transfer fees for whichever quarter is current, not a Pak Rummy–specific number.
 
 ## What this page does not cover
 
