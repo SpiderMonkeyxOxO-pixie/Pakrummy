@@ -5,9 +5,9 @@ import Callout from '@/components/Callout.astro';
 import { buildStandardPageSchema } from '@/lib/pageSchema';
 import { GAMES } from '@/config/games';
 
-const title = 'Rummy on Pak Rummy: Rules, Variants, and Formats';
+const title = 'Rummy on Pak Rummy: Formats, Setup, and Getting Started';
 const description =
-  '13-card Rummy is the confirmed core game on Pak Rummy. Here are the rules, common formats, and where to check table-specific details.';
+  '13-card Rummy is the confirmed core game on Pak Rummy. Here are the formats, table setup, and how to get started — see our full rulebook for every declaration rule.';
 const path = '/games/rummy/';
 const crumbs = [
   { name: 'Home', href: '/' },
@@ -46,13 +46,18 @@ const game = GAMES.find((g) => g.slug === 'rummy')!;
         </Callout>
       )}
 
-      <h2>Core rules</h2>
+      <h2>How a hand works</h2>
       <ul>
         <li>Each player is dealt 13 cards from one or two standard decks plus jokers, depending on table size.</li>
         <li>A valid hand needs at least two sequences, one of which must be a "pure" sequence (three or more consecutive cards of the same suit, no joker used).</li>
         <li>Remaining cards must form additional sequences or sets (same rank, different suits).</li>
         <li>Players draw and discard one card per turn until someone declares a valid hand.</li>
       </ul>
+      <p>
+        That's the short version. For every valid declaration combination and the specific
+        violations that invalidate a declare, see our
+        <a href="/guides/pak-rummy-rules/">complete Pak Rummy rulebook</a>.
+      </p>
 
       <h2>Common formats</h2>
       <p>
