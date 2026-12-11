@@ -9,14 +9,14 @@ import { buildStandardPageSchema } from '@/lib/pageSchema';
 
 const ctaLabel = downloadCtaLabel(SITE.officialDownloadUrl);
 
-const title = 'Pak Rummy Registration and Login Guide | Pak Rummy Official';
+const title = 'Pak Rummy Login and Registration Guide | Pak Rummy Official';
 const description =
-  'How registration and login typically work for real-money Rummy apps like Pak Rummy, plus what to do if you get locked out.';
+  "Our consolidated guide to logging into and registering on Pak Rummy, including what to do if you get locked out. The single page on this site for account access.";
 const path = '/register-login/';
 const crumbs = [
   { name: 'Home', href: '/' },
   { name: 'Guides', href: '/guides/' },
-  { name: 'Registration and Login', href: path },
+  { name: 'Login and Registration', href: path },
 ];
 const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
 ---
@@ -25,11 +25,13 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
   <section class="page-hero">
     <div class="container">
       <Breadcrumbs items={crumbs} />
-      <h1>Pak Rummy Registration and Login</h1>
+      <h1>Pak Rummy Login and Registration</h1>
       <p class="page-hero__summary">
-        Registration for real-money Rummy apps in this category typically starts with a mobile
-        number and an OTP, followed by identity verification before you can deposit. Here's the
-        general flow and where to go if something goes wrong.
+        This is the page we keep up to date for Pak Rummy account access — how registration and
+        login work, and where to go if you get locked out. You'll need the app itself first; our
+        <a href="/download/">verified download page</a> covers the checksum and manifest details
+        we've confirmed for the APK. What follows below is the general registration and login
+        flow, with the specific points we haven't yet verified for Pak Rummy called out clearly.
       </p>
     </div>
   </section>
@@ -70,11 +72,11 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         <li>If none of that works, contact <a href="/customer-service/">customer service</a> with your registered number ready.</li>
       </ul>
 
-      <h2>What's specific to Pak Rummy</h2>
+      <h2>What we haven't confirmed yet for Pak Rummy specifically</h2>
       <p>
         We haven't yet independently confirmed Pak Rummy's exact registration fields or OTP
-        provider. This page describes the general pattern for apps in this category; we'll update
-        it with Pak Rummy–specific detail once we can verify it.
+        provider. The steps above describe the general pattern for apps in this category; we'll
+        update this page with Pak Rummy–specific detail once we can verify it.
       </p>
 
       <div class="next-steps">
