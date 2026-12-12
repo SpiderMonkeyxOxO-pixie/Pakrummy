@@ -66,6 +66,10 @@ function lastmodForUrl(pageUrl) {
 export default defineConfig({
   site: SITE.productionUrl,
   output: 'static',
+  redirects: {
+    // 2026-12-12: duplicate "old version" post merged into the canonical /app-version/ page.
+    '/blog/pak-rummy-old-version-apk/': '/app-version/',
+  },
   trailingSlash: 'always',
   integrations: [
     sitemap({

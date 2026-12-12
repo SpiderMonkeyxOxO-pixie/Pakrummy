@@ -5,9 +5,12 @@ import FactTable from '@/components/FactTable.astro';
 import { SITE } from '@/config/site';
 import { buildStandardPageSchema } from '@/lib/pageSchema';
 
-const title = 'Pak Rummy App Version & Old Version APK Info | Pak Rummy Official';
+const title = 'Pak Rummy Old Version APK: Is There a 2022 Build? | Pak Rummy Official';
 const description =
-  'Current confirmed version and build number for the Pak Rummy Android app, plus why we don’t recommend an older version APK found elsewhere and what to check instead.';
+  'Looking for a Pak Rummy 2022 or old-version APK? pakrummy.com was registered in April 2025. Here’s what an “old” file really is, and the build we verified.';
+const heroImage = '/images/app-version-old-versions-hero.webp';
+const heroAlt =
+  'A timeline on a dark green background running from a worn, unlabelled package box to a sealed package with a verified checkmark, with a calendar page pinned between them';
 const path = '/app-version/';
 const crumbs = [
   { name: 'Home', href: '/' },
@@ -17,22 +20,41 @@ const crumbs = [
 const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
 ---
 
-<BaseLayout title={title} description={description} path={path} jsonLd={jsonLd}>
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={jsonLd}
+  ogImage={heroImage}
+  ogImageAlt={heroAlt}
+  ogImageWidth={1200}
+  ogImageHeight={630}
+>
   <section class="page-hero">
     <div class="container">
       <Breadcrumbs items={crumbs} />
-      <h1>Pak Rummy App Version</h1>
+      <h1>Pak Rummy App Version and Old Versions</h1>
       <p class="page-hero__summary">
-        We track the Pak Rummy app's version number, build, and changelog so you can confirm
-        you're running the latest release. Version, build, and file facts below come from the
-        build we host on our <a href="/download/">download page</a>; release date and changelog
-        history remain unconfirmed since the operator hasn't published either.
+        This page records which Pak Rummy build we have checked ourselves, and answers the
+        question many people arrive with: is there an older version, such as a “2022” APK? The
+        version, build and file facts below come from the build we host on our
+        <a href="/download/">download page</a>. The operator hasn't published a release date or
+        changelog, so neither appears here.
       </p>
     </div>
   </section>
 
   <section class="section-tight">
     <div class="container container-prose">
+      <img
+        class="app-version__hero"
+        src={heroImage}
+        alt={heroAlt}
+        width="1200"
+        height="630"
+        loading="eager"
+        fetchpriority="high"
+      />
       <img
         src="/images/pak-rummy-app-icon.png"
         alt="The official Pak Rummy app icon"
@@ -52,6 +74,84 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         ]}
       />
 
+      <h2>Is there a Pak Rummy 2022 old version?</h2>
+      <p>
+        Not one we can connect to this app. Public records, which we checked on 12 December 2026,
+        show when Pak Rummy's game site came online, and it was well after 2022:
+      </p>
+      <table class="fact-table">
+        <caption>Public records</caption>
+        <tbody>
+          <tr>
+            <th scope="row">pakrummy.com domain registration</th>
+            <td>24 April 2025, per the domain registry (RDAP) record for pakrummy.com</td>
+          </tr>
+          <tr>
+            <th scope="row">Earliest archived copy of pakrummy.com</th>
+            <td>24 April 2025, the same day, per the Internet Archive (Wayback Machine)</td>
+          </tr>
+          <tr>
+            <th scope="row">Oldest Pak Rummy build we have verified</th>
+            <td>v1.1.2, build 112, from our own check of the hosted file on 17 August 2026</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        A file sold as “Pak Rummy 2022” therefore claims to be more than two years older than the
+        domain the game is played on. That leaves two likely explanations: it's a different app
+        with a similar name, or it's a file that someone has labelled with a popular search term to
+        get downloads.
+      </p>
+      <p>
+        A domain record only shows the current registration. We can't rule out that someone else
+        used the name “Pak Rummy” before 2025, and that is the reason we can't treat any such file
+        as an older copy of this app.
+      </p>
+
+      <h2>A similarly named app</h2>
+      <p>
+        “Pak Rummy” is a short, generic name, and at least one other rummy app aimed at Pakistan
+        uses similar wording. One example is <strong>Rummy Pakistan</strong>, published by VNG
+        ZingPlay Game Studios. A third-party listing shows its version 0.0.5, last updated 26 April
+        2023. It is a separate app from a different publisher, and nothing we have links it to Pak
+        Rummy.
+      </p>
+
+      <h2>How to tell what an “old version” file really is</h2>
+      <ul>
+        <li>
+          <strong>Check the package name.</strong> A genuine Pak Rummy build of any age uses the
+          package name <code>com.rummy.pak.games</code>. A file with a different package name is a
+          different app, whatever its icon or file name says. Checking it before you install needs
+          an APK-inspection app. On stock Android, an installed app's version number appears at the
+          bottom of its App info screen.
+        </li>
+        <li>
+          <strong>Check the build number.</strong> We have verified build 112. A genuine older build
+          would have a lower number under the same package name. We haven't seen or verified one,
+          so we can't tell you what it contained.
+        </li>
+        <li>
+          <strong>Check the source.</strong> Compare where the file came from against our
+          <a href="/official-domains/">official domains guidance</a>. An APK mirror or file-sharing
+          link isn't a confirmed source, even if the page calls itself official.
+        </li>
+        <li>
+          <strong>Check the checksum.</strong> For the current build, compare the file's SHA-256
+          against the value on our <a href="/safety/">APK safety page</a>. An older build won't
+          match it by definition, which is why the package name and source checks above matter more
+          for old files.
+        </li>
+      </ul>
+
+      <h2>Want an older version because the current one isn't working?</h2>
+      <p>
+        Check whether your problem is one of the install or crash errors covered on our
+        <a href="/common-errors/">common app errors</a> page, and run through the
+        <a href="/install/">install guide</a>, before looking for an older file. An older APK from
+        an unknown source adds risk of its own.
+      </p>
+
       <h2>Why version tracking matters</h2>
       <p>
         Real-money gaming apps distributed as APKs update outside the Play Store's automatic
@@ -67,23 +167,6 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         gets logged on our <a href="/updates/">updates page</a> with the date it was verified.
       </p>
 
-      <h2>Looking for an Old Version APK?</h2>
-      <p>
-        If you're searching for an older Pak Rummy build — maybe because a link you found
-        elsewhere mentioned a different version number, or because you're trying to downgrade
-        after a problem with the current one — we don't host or recommend installing an older
-        version. We only verify and serve the current build shown in the table above, and an
-        older file found elsewhere hasn't gone through the same checksum and manifest check we
-        run on the current one. If an older-version link claims to be official, treat the
-        mismatch with the version we've verified here as a reason to check it against our
-        <a href="/official-domains/">official domains guidance</a> before installing anything.
-      </p>
-      <p>
-        If you're trying to downgrade because the current version has a specific problem, see our
-        <a href="/common-errors/">common app errors</a> page first — most install or crash issues
-        have a fix that doesn't involve running an older, unverified build.
-      </p>
-
       <div class="next-steps">
         <h2>Next steps</h2>
         <ul class="link-list">
@@ -95,3 +178,14 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .app-version__hero {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-5);
+  }
+</style>

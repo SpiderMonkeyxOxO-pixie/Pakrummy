@@ -2,6 +2,8 @@
 title: "Pak Rummy Old Version APK: Why We Only List the Current Build"
 description: "Looking for an old Pak Rummy APK? Here's why we only list the current verified build (v1.1.2) — and why installing an outdated APK is a real security risk."
 publishDate: "2026-11-14"
+# Merged into /app-version/ on 2026-12-12 (duplicate topic). Redirect in astro.config.mjs.
+draft: true
 author: "PakRummyOfficial.com Editorial Team"
 category: "industry"
 image: "/images/blog-pak-rummy-old-version-apk-hero.webp"
