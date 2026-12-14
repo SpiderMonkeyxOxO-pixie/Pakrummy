@@ -21,6 +21,8 @@ const path = `/blog/${post.slug}/`;
 
 <ArticleLayout
   title={post.data.title}
+  seoTitle={post.data.seoTitle}
+  faqs={post.data.faqs}
   description={post.data.description}
   path={path}
   author={post.data.author}
@@ -33,6 +35,20 @@ const path = `/blog/${post.slug}/`;
   imageAlt={post.data.imageAlt ?? post.data.title}
 >
   <Content />
+
+  {
+    post.data.faqs && (
+      <>
+        <h2>Frequently asked questions</h2>
+        {post.data.faqs.map((item) => (
+          <>
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </>
+        ))}
+      </>
+    )
+  }
 
   {
     post.data.relatedLinks && (

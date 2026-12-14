@@ -28,6 +28,10 @@ const blog = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    /** <title> and social title, when it should differ from the H1. */
+    seoTitle: z.string().optional(),
+    /** Rendered as the visible FAQ and as FAQPage schema. */
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     description: z.string().max(200),
     publishDate: z.string(),
     updatedDate: z.string().optional(),

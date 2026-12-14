@@ -33,6 +33,7 @@ Initial keyword-to-page mapping for PakRummyOfficial.com. This is a starting map
 | `/account-deletion/` | "delete pak rummy account" | Standalone long-tail, no overlap |
 | `/complaints/` | "pak rummy complaint", "report fake pak rummy site" | Standalone, links back to Customer Service and Official Domains |
 | `/games/rummy/` | "pak rummy rules", "how to play rummy pak rummy" | Scoring math lives in the linked guide article instead of duplicating it here |
+| `/blog/pak-rummy-404-online/` | "pak rummy 404 online", "pak rummy 404 download" | Added 2026-12-14 (201 GSC impressions, previously landing on the homepage). Troubleshooting and identity only; download intent stays on `/download/` |
 | `/guides/rummy-scoring-explained/` | "rummy scoring", "rummy points explained" | Long-tail evergreen article, cross-linked from `/games/rummy/` rather than merged into it, to keep the product page focused on the app and the guide focused on rules |
 | `/legal-status/`, `/responsible-gaming/`, `/age-restrictions/` | "is pak rummy legal in pakistan", "pak rummy 18+" | Trust/compliance cluster, intentionally non-committal on legality per `docs/legal-review-checklist.md` |
 
