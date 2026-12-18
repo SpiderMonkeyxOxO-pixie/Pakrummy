@@ -20,7 +20,7 @@ Initial keyword-to-page mapping for PakRummyOfficial.com. This is a starting map
 | pak rummy teen patti | Informational — game-specific | `/games/teen-patti/` | Game page | Check download status | Games hub, Download, Responsible Gaming | — |
 | pak rummy poker | Informational — game-specific | `/games/poker/` | Game page | Check download status | Games hub, Download, Responsible Gaming | — |
 | pak rummy slots | Informational — game-specific | `/games/slots/` | Game page | Check download status | Games hub, Download, Responsible Gaming | — |
-| pak rummy aviator | Informational — game-specific | `/games/aviator/` | Game page | Check download status | Games hub, Crash, Responsible Gaming | Distinct from `/games/crash/` — same genre, different query intent (searchers name the specific title) |
+| pak rummy aviator, pak aviator, pak aviator game | Informational — game-specific | `/games/aviator/` | Game page | Check download status | Games hub, Crash, Responsible Gaming | Distinct from `/games/crash/` — same genre, different query intent (searchers name the specific title) |
 | pak rummy crash game | Informational — game-specific | `/games/crash/` | Game page | Check download status | Games hub, Aviator, Responsible Gaming | Distinct from `/games/aviator/`, cross-linked both ways |
 
 ## Additional pages not in the original brief table (mapped for completeness)

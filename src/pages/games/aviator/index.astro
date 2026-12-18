@@ -4,21 +4,64 @@ import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import Callout from '@/components/Callout.astro';
 import { buildStandardPageSchema } from '@/lib/pageSchema';
 import { GAMES } from '@/config/games';
+import { SITE } from '@/config/site';
 
-const title = 'Aviator on Pak Rummy: How the Multiplier Game Works';
+const title = 'Pak Aviator: How Aviator Works on the Pak Rummy App';
 const description =
-  'Aviator is confirmed available on the Pak Rummy app. How the rising-multiplier, cash-out-before-it-flies-away mechanic works.';
+  "Pak Aviator is the Aviator multiplier game inside the Pak Rummy app. How a round works, when to cash out, and what we haven't verified yet.";
+const heroImage = '/images/games-aviator-hero.webp';
+const heroAlt =
+  'Small propeller plane climbing over a dark green field with a rising glowing curve behind it';
+const faqs = [
+  {
+    q: 'Is Pak Aviator the same as Aviator on Pak Rummy?',
+    a: '"Pak Aviator" is how many players search for the Aviator game inside the Pak Rummy app. We have not confirmed any separate app with that name.',
+  },
+  {
+    q: 'Do I need to download Aviator separately?',
+    a: 'No. Aviator is a module inside the Pak Rummy app, so installing and registering for Pak Rummy is all you need.',
+  },
+  {
+    q: "Is Pak Rummy's Aviator provably fair?",
+    a: "We haven't confirmed that. Some games in this genre publish a provably-fair check, so look on the game's info screen and don't assume it's there.",
+  },
+];
 const path = '/games/aviator/';
 const crumbs = [
   { name: 'Home', href: '/' },
   { name: 'Games', href: '/games/' },
   { name: 'Aviator', href: path },
 ];
-const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
+const baseJsonLd = buildStandardPageSchema({ title, description, path, crumbs });
+const canonical = new URL(path, SITE.productionUrl).toString();
+const jsonLd = {
+  ...baseJsonLd,
+  '@graph': [
+    ...baseJsonLd['@graph'],
+    {
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+  ],
+};
 const game = GAMES.find((g) => g.slug === 'aviator')!;
 ---
 
-<BaseLayout title={title} description={description} path={path} jsonLd={jsonLd}>
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={jsonLd}
+  ogImage={heroImage}
+  ogImageAlt={heroAlt}
+  ogImageWidth={1200}
+  ogImageHeight={630}
+>
   <section class="page-hero">
     <div class="container">
       <img
@@ -29,23 +72,41 @@ const game = GAMES.find((g) => g.slug === 'aviator')!;
         style="border-radius: var(--radius-md); margin-bottom: var(--space-4);"
       />
       <Breadcrumbs items={crumbs} />
-      <h1>Aviator on Pak Rummy</h1>
+      <h1>Pak Aviator: Aviator on the Pak Rummy App</h1>
       <p class="page-hero__summary">
-        Aviator is a round-based multiplier game: a plane takes off and a multiplier climbs from
-        1.00x. You place a stake before the round starts, then choose when to cash out — the
-        longer you wait, the higher the multiplier, but if the plane "flies away" before you cash
-        out, you lose your stake.
+        Pak Aviator is how many players search for the Aviator game inside the Pak Rummy app. A
+        plane takes off, a multiplier climbs from 1.00x, and you decide when to cash out. Wait
+        longer and the payout grows, but if the plane flies away first, the stake is gone.
       </p>
     </div>
   </section>
 
   <section class="section-tight">
     <div class="container container-prose">
+      <img
+        class="aviator__hero"
+        src={heroImage}
+        alt={heroAlt}
+        width="1200"
+        height="630"
+        loading="eager"
+        fetchpriority="high"
+      />
+
       {game.verificationNote && (
         <Callout title="How we confirmed this">
           <p>{game.verificationNote}</p>
         </Callout>
       )}
+
+      <h2>Is Pak Aviator a separate app?</h2>
+      <p>
+        No. We have confirmed Aviator only as a game module inside the Pak Rummy app, listed in the
+        app's own manifest. It runs inside Pak Rummy, so there is nothing extra to install. We have
+        not checked any standalone app sold under the name "Pak Aviator". If you find one, treat it
+        as unrelated to Pak Rummy until proven otherwise, and install only through our
+        <a href="/download/">download status page</a>.
+      </p>
 
       <h2>How a round works</h2>
       <ol class="steps">
@@ -56,6 +117,22 @@ const game = GAMES.find((g) => g.slug === 'aviator')!;
         <li>The round-end multiplier is unpredictable — it can end at 1.01x or run into the hundreds, and there's no way to know in advance.</li>
       </ol>
 
+      <h2>When to cash out</h2>
+      <p>
+        No cash-out point is "correct", because a round can end at 1.01x or run much higher, and
+        nothing in the game tells you which in advance. What you can control is the plan you bring
+        in:
+      </p>
+      <ul>
+        <li>Decide on a target multiplier before the round starts, and cash out when it's reached instead of watching for more.</li>
+        <li>Keep the stake the same from round to round. Raising it to win back a loss is how sessions get expensive in this genre.</li>
+        <li>Stop when your session budget is used up, even mid-streak.</li>
+      </ul>
+      <p>
+        The <a href="/blog/how-aviator-game-works/">full Aviator walkthrough</a> explains why the end
+        point can't be predicted, and why patterns in past rounds don't help.
+      </p>
+
       <Callout variant="warning" title="Outcome timing is not verified as provably fair">
         <p>
           Some platforms in this genre publish a "provably fair" cryptographic method so players
@@ -65,12 +142,24 @@ const game = GAMES.find((g) => g.slug === 'aviator')!;
         </p>
       </Callout>
 
-      <h2>Related titles bundled with the app</h2>
+      <h2>What we haven't verified</h2>
       <p>
-        The app's manifest also lists several other titles in the same rising-multiplier genre —
-        CrashX, Aviatrix, JetX, Zeppelin — alongside our separate <a href="/games/crash/">Crash</a>
-        page. They share the same core cash-out-before-it-ends mechanic with different visual
-        themes.
+        We confirm that the Aviator module is in the app. These details are not confirmed, so check
+        them on the game's own info screen before you play:
+      </p>
+      <ul>
+        <li>minimum and maximum stake per round</li>
+        <li>the highest possible multiplier or payout cap</li>
+        <li>whether an automatic cash-out setting is offered</li>
+        <li>whether rounds use a provably-fair method</li>
+      </ul>
+
+      <h2>Aviator or Crash?</h2>
+      <p>
+        Both are rising-multiplier games where you cash out before the round ends. Aviator shows a
+        plane flying off, and our <a href="/games/crash/">Crash page</a> covers the version where a
+        line crashes. The app's manifest also lists CrashX, Aviatrix, JetX and Zeppelin, which use
+        the same cash-out idea with different themes.
       </p>
 
       <h2>Getting started</h2>
@@ -79,6 +168,14 @@ const game = GAMES.find((g) => g.slug === 'aviator')!;
         <li>Complete <a href="/register-login/">registration</a> before you play for real money.</li>
         <li>Set a per-round stake and a session budget before you start — this genre moves fast.</li>
       </ol>
+
+      <h2>Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </>
+      ))}
 
       <div class="next-steps">
         <h2>Next steps</h2>
@@ -97,3 +194,14 @@ const game = GAMES.find((g) => g.slug === 'aviator')!;
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .aviator__hero {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-5);
+  }
+</style>
