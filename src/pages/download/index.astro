@@ -77,13 +77,19 @@ const jsonLd = buildJsonLdGraph([
         </p>
       </Callout>
 
+      <p>
+        The file offered on this page is version 1.1.2 (build 112). A newer build, 1.1.6 (build
+        116), was behind the download button on pakrummy.com when we checked on 19 December 2026.
+        See <a href="/updates/pak-rummy-version-1-1-6/">what we found</a>.
+      </p>
+
       <h2>What we've verified</h2>
       <FactTable
         caption="Download facts"
         rows={[
           { label: 'App name', fact: SITE.brandName },
           { label: 'Official download URL', fact: SITE.officialDownloadUrl },
-          { label: 'Current version', fact: SITE.appVersion },
+          { label: 'Version of this file', fact: SITE.appVersion },
           { label: 'File size', fact: SITE.appFileSizeMb, formatter: (v: number) => `${v} MB` },
           { label: 'Package name', fact: SITE.appPackageName },
           { label: 'SHA-256 checksum', fact: SITE.appSha256 },

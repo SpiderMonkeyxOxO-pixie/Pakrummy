@@ -17,7 +17,7 @@ const crumbs = [
   { name: 'Guides', href: '/guides/' },
   { name: 'App Updates', href: path },
 ];
-const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
+const jsonLd = buildStandardPageSchema({ title, description, path, crumbs, dateModified: '2026-12-23' });
 ---
 
 <BaseLayout
@@ -38,9 +38,11 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         This page records which Pak Rummy build we have checked ourselves, and answers the
         question many people arrive with: is there an older version, such as a “2022” APK? The
         version, build and file facts below come from the build we host on our
-        <a href="/download/">download page</a>. The operator hasn't published a release date or
-        changelog, so neither appears here.
+        <a href="/download/">download page</a>. That file is version 1.1.2. A newer build, 1.1.6,
+        also exists, and the comparison is further down. The operator hasn't published a release
+        date or changelog, so neither appears here.
       </p>
+      <p class="fine-print">Page updated 23 December 2026.</p>
     </div>
   </section>
 
@@ -66,18 +68,18 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
       <FactTable
         caption="Pak Rummy version information"
         rows={[
-          { label: 'Current version', fact: SITE.appVersion },
+          { label: 'Version we host', fact: SITE.appVersion },
           { label: 'Build number', fact: SITE.appBuildNumber },
           { label: 'Release date', fact: SITE.appReleaseDate },
-          { label: 'Last updated', fact: SITE.appLastVerifiedDate },
+          { label: 'Date we checked the hosted file', fact: SITE.appLastVerifiedDate },
           { label: 'Changelog', fact: SITE.appChangelogUrl },
         ]}
       />
 
-      <h2>Is there a Pak Rummy 2022 old version?</h2>
+      <h2>Is there a Pak Rummy 2021, 2022 or 2023 version?</h2>
       <p>
         Not one we can connect to this app. Public records, which we checked on 12 December 2026,
-        show when Pak Rummy's game site came online, and it was well after 2022:
+        show that Pak Rummy's game site came online in April 2025:
       </p>
       <table class="fact-table">
         <caption>Public records</caption>
@@ -97,8 +99,9 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         </tbody>
       </table>
       <p>
-        A file sold as “Pak Rummy 2022” therefore claims to be more than two years older than the
-        domain the game is played on. That leaves two likely explanations: it's a different app
+        A file labelled “Pak Rummy 2021”, “2022” or “2023” therefore claims to be older than the
+        domain the game is played on: by more than three years for 2021, more than two years for
+        2022, and more than a year for 2023. That leaves two likely explanations: it's a different app
         with a similar name, or it's a file that someone has labelled with a popular search term to
         get downloads.
       </p>
@@ -106,6 +109,23 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         A domain record only shows the current registration. We can't rule out that someone else
         used the name “Pak Rummy” before 2025, and that is the reason we can't treat any such file
         as an older copy of this app.
+      </p>
+
+      <h2>Is there an old Pak Rummy version on the Play Store?</h2>
+      <p>
+        We found no Pak Rummy listing on Google Play. On 19 December and again on 23 December 2026,
+        the Play Store address for the app's package name, <code>com.rummy.pak.games</code>,
+        returned a Not Found page. We checked from outside Pakistan. A listing can appear or be
+        removed at any time, so this records two checks. It is not a permanent answer.
+      </p>
+      <p>
+        So we found no Play Store “old version” to go back to either. The Pak Rummy builds we have
+        seen are APK files: the one we host and the one behind the pakrummy.com download button.
+      </p>
+      <p>
+        If a Play Store search shows a rummy app with a similar name, open its listing and check the
+        developer. The package name is in the page address, after <code>id=</code>. If it isn't
+        <code>com.rummy.pak.games</code>, it is a different app.
       </p>
 
       <h2>A similarly named app</h2>
@@ -127,20 +147,22 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
           bottom of its App info screen.
         </li>
         <li>
-          <strong>Check the build number.</strong> We have verified build 112. A genuine older build
-          would have a lower number under the same package name. We haven't seen or verified one,
-          so we can't tell you what it contained.
+          <strong>Check the build number.</strong> We have checked builds 112 (version 1.1.2) and
+          116 (version 1.1.6). A genuine older build would have a number below 112 under the same
+          package name. We haven't seen one, so we can't tell you what it contained.
         </li>
         <li>
           <strong>Check the source.</strong> Compare where the file came from against our
           <a href="/official-domains/">official domains guidance</a>. An APK mirror or file-sharing
-          link isn't a confirmed source, even if the page calls itself official.
+          link isn't a confirmed source, even if the page calls itself official. The same goes for
+          APK download sites such as Uptodown: we haven't checked whether they list a Pak Rummy
+          file, or what it would be.
         </li>
         <li>
-          <strong>Check the checksum.</strong> For the current build, compare the file's SHA-256
-          against the value on our <a href="/safety/">APK safety page</a>. An older build won't
-          match it by definition, which is why the package name and source checks above matter more
-          for old files.
+          <strong>Check the checksum.</strong> For the build we host (1.1.2), compare the file's
+          SHA-256 against the value on our <a href="/safety/">APK safety page</a>. Any other build,
+          older or newer, won't match it. That is why the package name and source checks above
+          matter more for other files.
         </li>
       </ul>
       <p>
@@ -164,14 +186,45 @@ const jsonLd = buildStandardPageSchema({ title, description, path, crumbs });
         served by the developer anymore, which is a signal worth checking before you trust it.
       </p>
 
-      <h2>What changed?</h2>
+      <h2>Pak Rummy 1.1.2 vs 1.1.6: what we can see</h2>
+      <table class="fact-table">
+        <caption>1.1.2 and 1.1.6 compared</caption>
+        <tbody>
+          <tr>
+            <th scope="row">The version we host</th>
+            <td>1.1.2, build 112, 38.7 MB. Read from the file on 17 August 2026.</td>
+          </tr>
+          <tr>
+            <th scope="row">The version on pakrummy.com</th>
+            <td>
+              1.1.6, build 116, 31.2 MB. Read from the file its download button gave us on 19
+              December 2026.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Package name</th>
+            <td><code>com.rummy.pak.games</code> in both</td>
+          </tr>
+          <tr>
+            <th scope="row">Permissions</th>
+            <td>The same in both</td>
+          </tr>
+          <tr>
+            <th scope="row">Signing certificate</th>
+            <td>The same in both</td>
+          </tr>
+          <tr>
+            <th scope="row">Changelog</th>
+            <td>None published for either</td>
+          </tr>
+        </tbody>
+      </table>
       <p>
-        Version 1.1.2 (build 112) is the first build we verified, and it is still the one we host.
-        On 19 December 2026 the download button on pakrummy.com gave us version 1.1.6 (build 116).
-        It has the same package name, the same permissions and the same signing certificate as
-        1.1.2, and the file is smaller: 31.2 MB against 38.7 MB. We found no published changelog, so
-        we can't say what changed inside the app. From here on, every version change we confirm
-        gets logged on our <a href="/updates/">updates page</a> with the date it was verified.
+        Both files have the same package name and were signed with the same certificate. We found
+        no changelog, so we can't say what changed inside the app or when 1.1.6 came out. The file
+        on our download page is still 1.1.2. We log every version change we confirm on our
+        <a href="/updates/">updates page</a>. Here is the
+        <a href="/updates/pak-rummy-version-1-1-6/">1.1.6 entry</a>.
       </p>
 
       <div class="next-steps">
