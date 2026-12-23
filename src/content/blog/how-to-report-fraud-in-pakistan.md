@@ -1,7 +1,7 @@
 ---
 title: "How to Report Online Fraud in Pakistan"
 description: "Where to report a suspected online scam or fake app in Pakistan, what to do about the money itself, and the evidence to gather before you file a report."
-publishDate: "2026-11-10"
+publishDate: "2026-12-23"
 author: "PakRummyOfficial.com Editorial Team"
 category: "pakistan"
 image: "/images/blog-how-to-report-fraud-in-pakistan-hero.webp"
@@ -17,7 +17,7 @@ relatedLinks:
 
 ## Direct answer
 
-If you suspect online fraud in Pakistan, there are two separate tracks worth pursuing: report the crime itself to the National Cyber Crime Investigation Agency (NCCIA) — the agency that took over cybercrime complaint-handling from the FIA's former Cyber Crime Wing in 2024 — and separately pursue the money through your bank or wallet's own dispute process, since a criminal report and a financial recovery are not the same thing.
+If you suspect online fraud in Pakistan, there are two separate tracks worth pursuing: report the crime itself to the National Cyber Crime Investigation Agency, NCCIA (helpline 1799), and separately pursue the money through your bank or wallet's own dispute process, since a criminal report and a financial recovery are not the same thing.
 
 ## Two different problems, two different paths
 
@@ -30,7 +30,9 @@ Pursuing both, rather than just one, gives you the best realistic chance at both
 
 ## Reporting the crime
 
-The agency responsible for cybercrime complaints in Pakistan changed in 2024: the FIA's Cyber Crime Wing became defunct and the **National Cyber Crime Investigation Agency (NCCIA)** took over its function, confirmed by [Arab News Pakistan's coverage of the handover](https://www.arabnews.pk/node/2528156). We're not going to publish a specific phone number or web form link here, because we found genuinely conflicting figures across different sources while researching this piece, and this site doesn't publish a number we can't personally confirm is current. Search for "NCCIA" (or, if that doesn't turn up a live official page by the time you're reading this, the FIA's own site) to find their current official contact details directly, rather than trusting a number from an older blog post — ours included, if enough time has passed.
+The **National Cyber Crime Investigation Agency (NCCIA)** has replaced the FIA's Cyber Crime Wing, so older posts that send you to the FIA are out of date. Its helpline is **1799**, launched in June 2025 according to [Arab News Pakistan](https://www.arabnews.pk/node/2603229) and [ProPakistani](https://propakistani.pk/2025/06/03/cyber-helpline-1799-launched/). The agency's website is nccia.gov.pk.
+
+We checked these sources on 23 December 2026 and have not called the line ourselves. Contact details can change, so if 1799 does not connect, look up the current number on the agency's own site and not in a chat group.
 
 ## Recovering the money
 
@@ -62,7 +64,7 @@ No — we have no investigative authority or access to any platform's systems. W
 
 ## What this page does not cover
 
-This is general guidance on where to report fraud in Pakistan, not legal advice, and it doesn't cover every possible scam type or jurisdiction-specific nuance. Deliberately left out: any specific phone number or web-form URL we couldn't verify as currently accurate at the time of writing — look up the current official NCCIA contact directly.
+This is general guidance on where to report fraud in Pakistan, not legal advice, and it doesn't cover every possible scam type or jurisdiction-specific nuance. We rely on published reports for the helpline number and have not tested it.
 
 ## Related reading
 
