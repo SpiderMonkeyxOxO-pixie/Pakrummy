@@ -47,7 +47,7 @@ Most people who search for it want the app itself or help with an account. Start
 | The build behind the pakrummy.com button | Version 1.1.6, build 116 |
 | Google Play listing for `com.rummy.pak.games` | Not Found |
 
-Both builds use the package name `com.rummy.pak.games` and carry the same signing certificate.
+Both builds use the package name `com.rummy.pak.games` and carry the same signing certificate. Other Yono-style apps we checked on 24 December 2026 carry that certificate too, so check the package name as well as the signer.
 
 ## Is Pak Rummy 404 Online on the Play Store?
 
