@@ -34,6 +34,8 @@ Initial keyword-to-page mapping for PakRummyOfficial.com. This is a starting map
 | `/complaints/` | "pak rummy complaint", "report fake pak rummy site" | Standalone, links back to Customer Service and Official Domains |
 | `/games/rummy/` | "pak rummy rules", "how to play rummy pak rummy" | Scoring math lives in the linked guide article instead of duplicating it here |
 | `/blog/pak-rummy-404-online/` | "pak rummy 404 online", "pak rummy 404 download" | Added 2026-12-14 (201 GSC impressions, previously landing on the homepage). Troubleshooting and identity only; download intent stays on `/download/` |
+| `/blog/is-pak-rummy-halal-or-haram/` | "pak rummy is halal or haram" | Added 2026-12-23 (1,200/month in Pakistan, Ahrefs). Religious question only; legality stays on `/legal-status/` |
+| `/blog/aviator-predictor-signals-are-a-scam/` | "pak aviator predictor apk" | Published 2026-12-23 from scheduled-posts (1,000/month in Pakistan, Ahrefs). `/games/aviator/` keeps "pak aviator" |
 | `/guides/rummy-scoring-explained/` | "rummy scoring", "rummy points explained" | Long-tail evergreen article, cross-linked from `/games/rummy/` rather than merged into it, to keep the product page focused on the app and the guide focused on rules |
 | `/legal-status/`, `/responsible-gaming/`, `/age-restrictions/` | "is pak rummy legal in pakistan", "pak rummy 18+" | Trust/compliance cluster, intentionally non-committal on legality per `docs/legal-review-checklist.md` |
 
